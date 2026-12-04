@@ -1,5 +1,5 @@
 from manim import *
-from numpy import square
+
 
 class demo(Scene):
     def construct(self):
